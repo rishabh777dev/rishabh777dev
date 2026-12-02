@@ -2,7 +2,7 @@
 <img width="1882" height="1128" alt="image" src="https://github.com/user-attachments/assets/5f9bd3e2-d7ec-417f-918b-01aae5693809" />
 
 
-# 💫 About Me
+# 💫 Know About Me
 
 <br>
 
